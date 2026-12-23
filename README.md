@@ -1,195 +1,108 @@
 
 <div align="center">
 
-<!-- HEADER -->
-
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:071B3A,50:0759C7,100:168BFF&height=8" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=venom&height=220&text=SARA%20NEZIRI&fontSize=65&fontColor=FFFFFF&stroke=168BFF&strokeWidth=1&animation=fadeIn&color=0:020817,50:071B3A,100:0759C7" width="100%" />
 
 <br/>
 
-# <span style="color:#168BFF">SARA NEZIRI</span>
+### `DEVELOPING ENGINEER`  //  `DIGITAL INNOVATOR`
 
-### DEVELOPING ENGINEER
-
-**Web Development · E-Learning · Digital Solutions**
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=16&duration=2500&pause=800&color=168BFF&center=true&vCenter=true&width=600&lines=WEB+DEVELOPMENT;DIGITAL+SOLUTIONS;E-LEARNING+TECHNOLOGIES;BUILDING+WHAT'S+NEXT" />
 
 <br/>
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=19&duration=3000&pause=900&color=168BFF&center=true&vCenter=true&width=650&lines=Building+modern+digital+experiences;Developing+web+and+e-learning+solutions;Exploring+technology+and+innovation;Turning+ideas+into+digital+solutions" alt="Typing SVG" />
-
-<br/>
-
-<a href="https://github.com/sara-neziri-dev">
-<img src="https://img.shields.io/badge/GitHub-sara--neziri--dev-0B2D5C?style=for-the-badge&logo=github&logoColor=white" />
-</a>
-
-<br/><br/>
+[![GitHub](https://img.shields.io/badge/GITHUB-0B1F3A?style=for-the-badge&logo=github&logoColor=168BFF)](https://github.com/sara-neziri-dev)
+[![Profile Views](https://komarev.com/ghpvc/?username=sara-neziri-dev&style=for-the-badge&color=0759C7&label=PROFILE+VIEWS)](https://github.com/sara-neziri-dev)
 
 </div>
 
 ---
 
-## <span style="color:#168BFF">01 / ABOUT ME</span>
+<div align="center">
 
-I'm a **Developing Engineer** focused on building modern web experiences and practical digital solutions.
+## <span style="color:#168BFF">[ 01 ] — TECH ARSENAL</span>
 
-My work brings together web development, e-learning technologies, content management systems and digital infrastructure.
+**LANGUAGES**
 
-I enjoy exploring new technologies, solving technical challenges and continuously improving the way digital products are developed and delivered.
+<img src="https://skillicons.dev/icons?i=html,css,js,ts,php,python,ruby,rust,elixir,cs&theme=dark&perline=10" />
 
-- **Focus:** Web Development & Digital Solutions
-- **Specialization:** E-Learning & CMS Platforms
-- **Interests:** Modern Web Technologies, Backend Development & Infrastructure
-- **Approach:** Continuous Learning, Problem Solving & Innovation
+<br/><br/>
 
----
+**FRONTEND / BACKEND**
 
-## <span style="color:#168BFF">02 / TECHNOLOGY STACK</span>
+<img src="https://skillicons.dev/icons?i=react,nextjs,tailwind,nodejs,laravel&theme=dark" />
 
-### <span style="color:#168BFF">Programming Languages</span>
+<br/><br/>
 
-<p align="left">
-<img src="https://skillicons.dev/icons?i=html,css,js,ts,php,python,ruby,rust,elixir,cs&perline=10" />
-</p>
+**CMS / DATABASES**
 
-### <span style="color:#168BFF">Frontend Development</span>
+<img src="https://skillicons.dev/icons?i=wordpress,mysql,postgres&theme=dark" />
 
-<p align="left">
-<img src="https://skillicons.dev/icons?i=react,nextjs,tailwind&perline=8" />
-</p>
+<br/><br/>
 
-### <span style="color:#168BFF">Backend Development</span>
+**INFRASTRUCTURE / DEV TOOLS**
 
-<p align="left">
-<img src="https://skillicons.dev/icons?i=nodejs,laravel&perline=8" />
-</p>
+<img src="https://skillicons.dev/icons?i=linux,ubuntu,apache,docker,cloudflare,vscode,git,github,npm&theme=dark&perline=9" />
 
-**Also working with:** Drizzle ORM · PHP · Laravel · Node.js
-
-### <span style="color:#168BFF">CMS & E-Learning</span>
-
-<p align="left">
-<img src="https://skillicons.dev/icons?i=wordpress&perline=8" />
-</p>
-
-- WordPress CMS
-- Elementor · Avada · Fusion Builder
-- Moodle LMS
-- SCORM
-- E-Learning Platform Development
-- Multilingual Website Development
-
-### <span style="color:#168BFF">Databases</span>
-
-<p align="left">
-<img src="https://skillicons.dev/icons?i=mysql,postgres&perline=8" />
-</p>
-
-**Also:** MariaDB · SQL · pgvector
-
-### <span style="color:#168BFF">Infrastructure & Hosting</span>
-
-<p align="left">
-<img src="https://skillicons.dev/icons?i=linux,ubuntu,apache,docker,cloudflare&perline=8" />
-</p>
-
-- Bluehost · cPanel · Plesk
-- GoDaddy · Cloudflare
-- Caddy · Docker Compose
-- VPS & Server Administration
-- Domain & DNS Management
-- SSL/TLS & HTTPS
-- FileZilla
-
-### <span style="color:#168BFF">Development Tools</span>
-
-<p align="left">
-<img src="https://skillicons.dev/icons?i=vscode,git,github,docker,npm,pnpm&perline=8" />
-</p>
-
-- ESLint · Prettier
-- Vitest · Playwright
-- Linux Terminal
-
-### <span style="color:#168BFF">Platforms & Integrations</span>
-
-- Contact Form 7
-- WPGetAPI
-- Google Site Kit
-- Duplicator
-- UpdraftPlus
-- All-in-One WP Migration
-- HubSpot
+</div>
 
 ---
 
-## <span style="color:#168BFF">03 / AREAS OF INTEREST</span>
+<div align="center">
+
+## <span style="color:#168BFF">[ 02 ] — SYSTEM DOMAINS</span>
 
 <table>
 <tr>
-<td width="50%" valign="top">
+<td align="center" width="50%">
 
-### <span style="color:#168BFF">01 — Web Engineering</span>
+**01 / WEB ENGINEERING**
 
-Modern frontend and backend development, responsive interfaces and scalable web applications.
+`React` · `Next.js` · `PHP` · `Laravel` · `Node.js`
 
 </td>
-<td width="50%" valign="top">
+<td align="center" width="50%">
 
-### <span style="color:#168BFF">02 — Digital Learning</span>
+**02 / DIGITAL LEARNING**
 
-E-learning platforms, Moodle integrations, SCORM and digital education solutions.
+`Moodle` · `SCORM` · `E-Learning`
 
 </td>
 </tr>
 <tr>
-<td width="50%" valign="top">
+<td align="center" width="50%">
 
-### <span style="color:#168BFF">03 — Infrastructure</span>
+**03 / DATA SYSTEMS**
 
-Hosting, server environments, deployment, databases and web infrastructure.
+`MySQL` · `MariaDB` · `PostgreSQL` · `pgvector`
 
 </td>
-<td width="50%" valign="top">
+<td align="center" width="50%">
 
-### <span style="color:#168BFF">04 — Technology</span>
+**04 / INFRASTRUCTURE**
 
-Exploring programming languages, emerging technologies and better development practices.
+`Linux` · `Docker` · `Caddy` · `VPS` · `DNS`
 
 </td>
 </tr>
 </table>
 
----
-
-## <span style="color:#168BFF">04 / CURRENT MINDSET</span>
-
-<div align="center">
-
-### <span style="color:#168BFF">BUILD. LEARN. IMPROVE. REPEAT.</span>
-
-Always exploring. Always developing. Always moving forward.
-
-<br/>
-
-<img src="https://img.shields.io/badge/STATUS-Always%20Learning-0759C7?style=for-the-badge" />
-
 </div>
 
 ---
 
-## <span style="color:#168BFF">05 / CONNECT</span>
-
 <div align="center">
 
-<a href="https://github.com/sara-neziri-dev">
-<img src="https://img.shields.io/badge/GitHub-Explore%20My%20Profile-0759C7?style=for-the-badge&logo=github&logoColor=white" />
-</a>
+## <span style="color:#168BFF">[ 03 ] — NEXT HORIZON</span>
 
-<br/><br/>
+### `THINK → BUILD → EVOLVE`
 
-**Building today. Engineering tomorrow.**
+**Engineering digital experiences. Exploring what's possible.**
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:168BFF,50:0759C7,100:071B3A&height=8&section=footer" width="100%" />
+<br/>
+
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0759C7,50:168BFF,100:020817&height=4&section=footer" width="100%" />
+
+<sub>© SARA NEZIRI · DEVELOPING ENGINEER</sub>
 
 </div>
