@@ -1,6 +1,6 @@
 # Hi there, I'm Sara Neziri 👋
 
-### ICT Developing Engineer | Web Developer | E-Learning & Digital Solutions
+### Developing Engineer | Web Developer | E-Learning & Digital Solutions
 
 I'm an ICT Developing Engineer interested in building modern web applications, developing digital solutions, and working with web technologies, server infrastructure, and e-learning platforms.
 
