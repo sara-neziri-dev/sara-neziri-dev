@@ -1,66 +1,142 @@
-# Hi there, I'm Sara Neziri 👋
 
-### Developing Engineer | Web Developer | E-Learning & Digital Solutions
+<div align="center">
 
-I'm an ICT Developing Engineer interested in building modern web applications, developing digital solutions, and working with web technologies, server infrastructure, and e-learning platforms.
+# SARA NEZIRI
 
-I enjoy combining software development with practical IT solutions, from designing and developing websites to configuring servers, managing databases, and integrating digital platforms.
+### DEVELOPING ENGINEER
 
-### 💻 What I Work With
+**Engineering digital experiences. Building solutions. Exploring technology.**
 
-- 🌐 **Web Development:** Building responsive and modern websites and web applications.
-- ⚙️ **Backend Development:** Working with server-side technologies, APIs, and database integration.
-- 🖥️ **CMS & E-Learning:** Developing and managing WordPress websites and Moodle-based learning platforms.
-- ☁️ **Server & Infrastructure:** VPS management, Linux environments, domain configuration, DNS, and SSL/TLS.
-- 🔗 **Digital Integration:** Connecting platforms, integrating APIs, and supporting digital transformation.
+[![Profile Views](https://komarev.com/ghpvc/?username=sara-neziri-dev&color=2563eb&style=flat-square&label=PROFILE+VIEWS)](https://github.com/sara-neziri-dev)
 
-### 🛠️ Technologies & Tools
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=18&duration=3000&pause=1000&color=3B82F6&center=true&vCenter=true&width=650&lines=Web+Development+%7C+Software+Engineering;Frontend+%26+Backend+Technologies;Digital+Solutions+%26+Infrastructure;Always+Learning.+Always+Building." alt="Typing SVG" />
 
-**Programming Languages & Web Technologies**
+</div>
 
-HTML5 · CSS3 · JavaScript · TypeScript · PHP · Python · Ruby · Rust · Elixir · C#
+---
 
-**Frontend Development**
+## `01` / ABOUT ME
 
-React.js · Next.js · Tailwind CSS
+I'm a **Developing Engineer** passionate about technology, software development, and creating practical digital solutions.
 
-**Backend Development**
+My work and interests span modern web development, frontend and backend technologies, content management systems, database integration, server infrastructure, and e-learning platforms.
 
-Node.js · Laravel · Drizzle ORM
+I enjoy exploring different technologies, understanding how systems work, and turning ideas into functional, reliable digital experiences.
 
-**CMS & E-Learning Platforms**
+- Developing modern web applications and websites.
+- Working with frontend and backend technologies.
+- Building and managing WordPress and Moodle platforms.
+- Exploring server infrastructure, Linux environments, and deployment.
+- Integrating APIs, databases, and digital services.
+- Continuously expanding my knowledge across software technologies.
 
-WordPress · Moodle · Elementor · Avada · Fusion Builder · SCORM
+---
 
-**Databases**
+## `02` / TECHNOLOGY STACK
 
-MySQL · MariaDB · PostgreSQL · SQL
+### Programming Languages
 
-**Hosting & Server Infrastructure**
+<p>
+<img src="https://skillicons.dev/icons?i=html,css,js,ts,php,python,ruby,rust,elixir,cs" />
+</p>
 
-Linux · Ubuntu Server · Apache · Docker · VPS Management · Bluehost · cPanel · Plesk · Cloudflare · GoDaddy · SSL/TLS · DNS Management
+### Frontend Development
 
-**Development Tools**
+<p>
+<img src="https://skillicons.dev/icons?i=react,nextjs,tailwind" />
+</p>
 
-Visual Studio Code · Git · GitHub · npm · pnpm · Docker Compose · ESLint · Prettier · Vitest · Playwright · FileZilla
+### Backend Development
 
-**WordPress Plugins & Integrations**
+<p>
+<img src="https://skillicons.dev/icons?i=nodejs,laravel" />
+</p>
+
+**Additional technologies:** Drizzle ORM
+
+### CMS & E-Learning Platforms
+
+<p>
+<img src="https://skillicons.dev/icons?i=wordpress" />
+</p>
+
+WordPress · Elementor · Avada · Fusion Builder · Moodle · Moodle LMS · SCORM
+
+### Databases
+
+<p>
+<img src="https://skillicons.dev/icons?i=mysql,postgres" />
+</p>
+
+MariaDB · SQL · pgvector
+
+### Server & Infrastructure
+
+<p>
+<img src="https://skillicons.dev/icons?i=linux,ubuntu,apache,docker,cloudflare" />
+</p>
+
+Ubuntu Server · VPS Management · Docker Compose · Caddy · Apache · DNS Management · SSL/TLS · HTTPS
+
+Hosting & Management: Bluehost · cPanel · Plesk · GoDaddy
+
+### Development Tools
+
+<p>
+<img src="https://skillicons.dev/icons?i=vscode,git,github,npm,pnpm,docker,eslint,prettier" />
+</p>
+
+Vitest · Playwright · FileZilla · Linux Terminal
+
+### WordPress Plugins & Integrations
 
 Contact Form 7 · WPGetAPI · Google Site Kit · Duplicator · UpdraftPlus · All-in-One WP Migration
 
-**Other Platforms**
+### Other Platforms
 
 HubSpot
 
-### 🚀 Areas of Interest
+---
 
-- Full-Stack Web Development
-- Software Engineering
-- Cloud & Server Infrastructure
-- E-Learning Technologies
-- API Development & Integration
-- Digital Transformation
+## `03` / AREAS OF INTEREST
 
-### 📫 Connect With Me
+| Area | Focus |
+|---|---|
+| Web Development | Modern websites and web applications |
+| Software Engineering | Programming and application development |
+| Backend Development | Server-side logic and API integration |
+| Infrastructure | Linux, VPS and server management |
+| Databases | Data management and integration |
+| E-Learning | Moodle, SCORM and digital learning |
+| Digital Solutions | Platform integration and automation |
 
-- **GitHub:** [@sara-neziri-dev](https://github.com/sara-neziri-dev)
+---
+
+## `04` / CURRENT MINDSET
+
+```text
+LEARN       → Explore new technologies
+DEVELOP     → Turn ideas into working solutions
+INTEGRATE   → Connect systems and services
+IMPROVE     → Build better, smarter and more efficiently
+```
+
+I believe good engineering is built through curiosity, continuous learning, experimentation, and practical problem-solving.
+
+---
+
+## `05` / CONNECT
+
+<p align="center">
+<a href="https://github.com/sara-neziri-dev">
+<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
+</a>
+</p>
+
+<div align="center">
+
+**Thanks for visiting my profile.**
+
+*Building today. Improving tomorrow.*
+
+</div>
