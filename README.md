@@ -1,17 +1,19 @@
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=rect&height=230&text=SARA%20NEZIRI&fontSize=65&fontColor=FFFFFF&fontAlignY=45&desc=DEVELOPING%20ENGINEER%20%7C%20WEB%20%26%20DIGITAL%20SOLUTIONS&descSize=17&descAlignY=68&animation=fadeIn&color=0:0759C7,35:168BFF,70:00C6FF,100:635BFF" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=rect&height=12&color=0:00D4FF,45:1677FF,100:625BFF" width="100%" />
 
 <br/>
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&duration=2500&pause=700&color=168BFF&center=true&vCenter=true&width=650&lines=BUILDING+DIGITAL+EXPERIENCES;DEVELOPING+MODERN+WEB+SOLUTIONS;EXPLORING+TECHNOLOGY+%26+INNOVATION" />
+<img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=700&size=42&duration=4000&pause=1000&color=168BFF&center=true&vCenter=true&width=700&height=80&lines=SARA+NEZIRI" />
+
+### <code>DEVELOPING ENGINEER</code>
 
 <br/>
 
-<img src="https://img.shields.io/badge/WEB%20DEVELOPMENT-1677FF?style=for-the-badge" />
-<img src="https://img.shields.io/badge/DIGITAL%20SOLUTIONS-00B8D9?style=for-the-badge" />
-<img src="https://img.shields.io/badge/E--LEARNING-6655E8?style=for-the-badge" />
+<img src="https://img.shields.io/badge/01-WEB%20TECHNOLOGY-087CFF?style=flat-square" />
+<img src="https://img.shields.io/badge/02-DIGITAL%20SYSTEMS-00BFEA?style=flat-square" />
+<img src="https://img.shields.io/badge/03-INNOVATION-625BFF?style=flat-square" />
 
 <br/><br/>
 
@@ -21,23 +23,37 @@
 
 <div align="center">
 
-## 🔷 TECH STACK
+### <code> /  TECHNOLOGY MATRIX </code>
 
-### <span style="color:#168BFF">PROGRAMMING</span>
+<br/>
+
+**01 — CODE**
 
 <img src="https://skillicons.dev/icons?i=html,css,js,ts,php,python,ruby,rust,elixir,cs&theme=dark&perline=10" />
 
-### <span style="color:#00B8D9">FRONTEND & BACKEND</span>
+<br/><br/>
+
+**02 — DEVELOPMENT**
 
 <img src="https://skillicons.dev/icons?i=react,nextjs,tailwind,nodejs,laravel&theme=dark" />
 
-### <span style="color:#635BFF">CMS & DATABASES</span>
+<br/><br/>
+
+**03 — DATA & PLATFORMS**
 
 <img src="https://skillicons.dev/icons?i=wordpress,mysql,postgres&theme=dark" />
 
-### <span style="color:#168BFF">INFRASTRUCTURE & TOOLS</span>
+<br/><br/>
 
-<img src="https://skillicons.dev/icons?i=linux,ubuntu,apache,docker,cloudflare,vscode,git,github,npm&theme=dark&perline=9" />
+**04 — INFRASTRUCTURE**
+
+<img src="https://skillicons.dev/icons?i=linux,ubuntu,apache,docker,cloudflare&theme=dark" />
+
+<br/><br/>
+
+**05 — DEV ENVIRONMENT**
+
+<img src="https://skillicons.dev/icons?i=vscode,git,github,npm&theme=dark" />
 
 </div>
 
@@ -45,59 +61,61 @@
 
 <div align="center">
 
-## ⚡ SYSTEM DOMAINS
+### <code> /  SYSTEM CAPABILITIES </code>
 
 <table>
 <tr>
 <td align="center" width="50%">
 
-### <span style="color:#168BFF">01 / WEB ENGINEERING</span>
+<img src="https://img.shields.io/badge/WEB-1677FF?style=for-the-badge" />
 
-React · Next.js · PHP · Laravel · Node.js
+**Web Engineering**
+
+<sub>React · Next.js · PHP · Laravel · Node.js</sub>
 
 </td>
 <td align="center" width="50%">
 
-### <span style="color:#00B8D9">02 / DIGITAL LEARNING</span>
+<img src="https://img.shields.io/badge/LEARNING-00BFEA?style=for-the-badge" />
 
-Moodle · SCORM · E-Learning
+**E-Learning Systems**
+
+<sub>Moodle · SCORM · Digital Education</sub>
 
 </td>
 </tr>
 <tr>
 <td align="center" width="50%">
 
-### <span style="color:#635BFF">03 / DATA SYSTEMS</span>
+<img src="https://img.shields.io/badge/DATA-625BFF?style=for-the-badge" />
 
-MySQL · MariaDB · PostgreSQL · pgvector
+**Database Systems**
+
+<sub>MySQL · MariaDB · PostgreSQL · pgvector</sub>
 
 </td>
 <td align="center" width="50%">
 
-### <span style="color:#168BFF">04 / INFRASTRUCTURE</span>
+<img src="https://img.shields.io/badge/INFRASTRUCTURE-087CFF?style=for-the-badge" />
 
-Linux · Docker · Caddy · VPS · DNS
+**Cloud & Infrastructure**
+
+<sub>Linux · Docker · Caddy · VPS · DNS</sub>
 
 </td>
 </tr>
 </table>
 
-</div>
+<br/>
 
----
-
-<div align="center">
-
-## 🌐 CONNECT
+### <code> THINK  /  CREATE  /  EVOLVE </code>
 
 <a href="https://github.com/sara-neziri-dev">
-<img src="https://img.shields.io/badge/EXPLORE%20MY%20GITHUB-1677FF?style=for-the-badge&logo=github&logoColor=white" />
+<img src="https://img.shields.io/badge/CONNECT_ON_GITHUB-087CFF?style=for-the-badge&logo=github&logoColor=white" />
 </a>
 
 <br/><br/>
 
-### <span style="color:#168BFF">THINK BIG. BUILD BOLD. KEEP EVOLVING.</span>
-
-<img src="https://capsule-render.vercel.app/api?type=rect&height=12&section=footer&color=0:635BFF,35:00C6FF,70:168BFF,100:0759C7" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=rect&height=8&color=0:625BFF,50:00BFEA,100:087CFF" width="100%" />
 
 </div>
